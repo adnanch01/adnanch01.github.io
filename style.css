@@ -1,0 +1,114 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-areas:
+    "logo logo"
+    "header header"
+    "nav nav"
+    "about quick1"
+    "about quick2"
+    "footer footer";
+  grid-template-columns: 2fr 1fr;
+  grid-gap: 10px;
+
+  /* Background image */
+  background: url("background.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Logo + slogan */
+.logo {
+  grid-area: logo;
+  background: #d9f0f9;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  grid-area: header;
+  background: #a8e0f0;
+  text-align: center;
+  padding: 20px;
+}
+.header img.headshot {
+  width: 120px;
+  border-radius: 50%;
+  margin-top: 10px;
+}
+
+/* Navigation */
+.nav {
+  grid-area: nav;
+  background: #e0f7f7;
+  text-align: center;
+  padding: 10px;
+}
+.nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: teal;
+  font-weight: bold;
+}
+.nav a:hover {
+  color: crimson;
+}
+
+/* About section */
+.about {
+  grid-area: about;
+  background: #f0fafa;
+  padding: 15px;
+}
+.about .quote {
+  margin-top: 15px;
+  padding: 10px;
+  background: #e8fbfb;
+  border-left: 4px solid teal;
+  font-style: italic;
+}
+
+/* Zebra table */
+.zebra {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0;
+}
+.zebra td {
+  padding: 8px;
+}
+.zebra tr:nth-child(even) {
+  background-color: #e8fbfb;
+}
+.zebra tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+/* Quick links */
+.quick1, .quick2 {
+  background: #e8fbfb;
+  padding: 15px;
+}
+.quick1 { grid-area: quick1; }
+.quick2 { grid-area: quick2; }
+
+/* Footer */
+.footer {
+  grid-area: footer;
+  background: #a8f0f0;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Highlighted spans */
+.highlight {
+  color: red;
+  font-weight: bold;
+}
+body {
+    font-family: sans-serif;
+    background: url("background.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
